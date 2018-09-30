@@ -11,6 +11,7 @@ This point the tool will run over the game! **For each word that the tool doesn'
 > if you have saved the words, the game will automatically load it.
 
 ## Hotkeys
+* **F11** - Maximaze the tool
 * **F10** - Save and exit application
 * **F9** - Save the words you stored
 * **F8** - Increasy delay between words by 50ms.
